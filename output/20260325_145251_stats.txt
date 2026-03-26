@@ -1,0 +1,13 @@
+==================================================
+TR Firma Scraper - İstatistik Raporu
+Tarih: 2026-03-25 14:52:52
+==================================================
+Toplam firma:                5
+Website bulunan:             3 (%60.0)
+Email bulunan:               3 (%60.0)
+  - Scrape edilen:           2
+  - Tahmin edilen:           1
+==================================================
+Domain Finder: {'total_requests': 5, 'successful': 3, 'failed': 2}
+Email Scraper: {'total_requests': 3, 'emails_found': 2, 'emails_guessed': 1, 'failed': 0}
+==================================================

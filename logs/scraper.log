@@ -1,0 +1,79 @@
+2026-03-25 14:52:47 | INFO     | TRScraper | ============================================================
+2026-03-25 14:52:47 | INFO     | TRScraper | TR Firma Scraper Pipeline başlatıldı
+2026-03-25 14:52:47 | INFO     | TRScraper | Paralel istek: 5
+2026-03-25 14:52:47 | INFO     | TRScraper | Proxy: Devre dışı
+2026-03-25 14:52:47 | INFO     | TRScraper | SerpAPI: Devre dışı
+2026-03-25 14:52:47 | INFO     | TRScraper | ============================================================
+2026-03-25 14:52:47 | INFO     | TRScraper.collector | 5 adet mock firma adı üretiliyor...
+2026-03-25 14:52:47 | INFO     | TRScraper.collector | 5 adet mock firma adı üretildi
+2026-03-25 14:52:47 | INFO     | TRScraper.collector | Mock olarak 5 firma eklendi
+2026-03-25 14:52:47 | INFO     | TRScraper.collector | Toplam 5 firma hazır
+2026-03-25 14:52:47 | INFO     | TRScraper | Toplam 5 firma yüklendi
+2026-03-25 14:52:49 | INFO     | TRScraper | Domain sonuçları: 3/5 başarılı (%60.0)
+2026-03-25 14:52:51 | INFO     | TRScraper | Temizlenmiş sonuç: 5 kayıt
+2026-03-25 14:52:51 | INFO     | TRScraper | CSV kaydedildi: output\20260325_145251_firmalar.csv
+2026-03-25 14:52:52 | INFO     | TRScraper | Excel kaydedildi: output\20260325_145251_firmalar.xlsx
+2026-03-25 14:52:52 | INFO     | TRScraper | Pipeline tamamlandı: 5 firma, 3 website, 3 email, 0dk 4sn, 1.1 firma/sn
+2026-03-25 15:32:26 | INFO     | TRScraper | ============================================================
+2026-03-25 15:32:26 | INFO     | TRScraper | TR Firma Scraper Pipeline baslatildi
+2026-03-25 15:32:26 | INFO     | TRScraper | Paralel istek: 10
+2026-03-25 15:32:26 | INFO     | TRScraper | Retry: 3 deneme
+2026-03-25 15:32:26 | INFO     | TRScraper | Timeout: 10s
+2026-03-25 15:32:26 | INFO     | TRScraper | Proxy: Devre disi
+2026-03-25 15:32:26 | INFO     | TRScraper | SerpAPI: Devre disi
+2026-03-25 15:32:26 | INFO     | TRScraper | ============================================================
+2026-03-25 15:32:26 | INFO     | TRScraper.collector | 5 adet mock firma adı üretiliyor...
+2026-03-25 15:32:26 | INFO     | TRScraper.collector | 5 adet mock firma adı üretildi
+2026-03-25 15:32:26 | INFO     | TRScraper.collector | Mock olarak 5 firma eklendi
+2026-03-25 15:32:26 | INFO     | TRScraper.collector | Toplam 5 firma hazır
+2026-03-25 15:32:26 | INFO     | TRScraper | Toplam 5 firma yuklendi
+2026-03-25 15:32:28 | INFO     | TRScraper | Domain sonuclari: 5/5 basarili (%100.0)
+2026-03-25 15:32:29 | INFO     | TRScraper | Temizlenmis sonuc: 5 kayit
+2026-03-25 15:32:29 | INFO     | TRScraper | CSV kaydedildi: output\20260325_153229_firmalar.csv
+2026-03-25 15:32:30 | INFO     | TRScraper | Excel kaydedildi: output\20260325_153229_firmalar.xlsx
+2026-03-25 15:32:30 | INFO     | TRScraper | TXT rapor: output\20260325_153229_teknik_analiz.txt
+2026-03-25 15:32:30 | INFO     | TRScraper | JSON rapor: output\20260325_153229_maliyet_raporu.json
+2026-03-25 15:32:30 | INFO     | TRScraper | HTML rapor: output\20260325_153229_rapor.html
+2026-03-25 15:32:30 | INFO     | TRScraper | Pipeline tamamlandi: 5 firma, 5 website, 5 email, 0dk 3sn, 1.6 firma/sn, maliyet=$0.0000
+2026-03-25 15:53:01 | INFO     | TRScraper | ============================================================
+2026-03-25 15:53:01 | INFO     | TRScraper | TR Firma Scraper Pipeline baslatildi
+2026-03-25 15:53:01 | INFO     | TRScraper | Paralel istek: 10
+2026-03-25 15:53:01 | INFO     | TRScraper | Retry: 3 deneme
+2026-03-25 15:53:01 | INFO     | TRScraper | Timeout: 10s
+2026-03-25 15:53:01 | INFO     | TRScraper | Proxy: Devre disi
+2026-03-25 15:53:01 | INFO     | TRScraper | SerpAPI: Devre disi
+2026-03-25 15:53:01 | INFO     | TRScraper | ============================================================
+2026-03-25 15:53:01 | INFO     | TRScraper.collector | Toplam 3000 arama sorgusu uretildi, hedef: 20 firma
+2026-03-25 15:53:14 | INFO     | TRScraper.collector | Hedef firma sayisina ulasildi: 290
+2026-03-25 15:53:14 | INFO     | TRScraper.collector | Toplam 20 benzersiz firma toplandi
+2026-03-25 15:53:14 | INFO     | TRScraper | Firma kazima tamamlandi: 290 firma, 20 sorgu, 83 sayfa tarandi
+2026-03-25 15:53:14 | INFO     | TRScraper | Toplam 20 firma yuklendi
+2026-03-25 15:53:16 | INFO     | TRScraper | Domain sonuclari: 15/20 basarili (%75.0)
+2026-03-25 15:56:57 | INFO     | TRScraper | Temizlenmis sonuc: 20 kayit
+2026-03-25 15:56:57 | INFO     | TRScraper | CSV kaydedildi: output\20260325_155657_firmalar.csv
+2026-03-25 15:56:57 | INFO     | TRScraper | Excel kaydedildi: output\20260325_155657_firmalar.xlsx
+2026-03-25 15:56:57 | INFO     | TRScraper | TXT rapor: output\20260325_155657_teknik_analiz.txt
+2026-03-25 15:56:57 | INFO     | TRScraper | JSON rapor: output\20260325_155657_maliyet_raporu.json
+2026-03-25 15:56:57 | INFO     | TRScraper | HTML rapor: output\20260325_155657_rapor.html
+2026-03-25 15:56:57 | INFO     | TRScraper | Pipeline tamamlandi: 20 firma, 15 website, 15 email, 3dk 56sn, 0.1 firma/sn, maliyet=$0.0000
+2026-03-25 15:59:37 | INFO     | TRScraper | ============================================================
+2026-03-25 15:59:37 | INFO     | TRScraper | TR Firma Scraper Pipeline baslatildi
+2026-03-25 15:59:37 | INFO     | TRScraper | Paralel istek: 10
+2026-03-25 15:59:37 | INFO     | TRScraper | Retry: 3 deneme
+2026-03-25 15:59:37 | INFO     | TRScraper | Timeout: 10s
+2026-03-25 15:59:37 | INFO     | TRScraper | Proxy: Devre disi
+2026-03-25 15:59:37 | INFO     | TRScraper | SerpAPI: Devre disi
+2026-03-25 15:59:37 | INFO     | TRScraper | ============================================================
+2026-03-25 15:59:37 | INFO     | TRScraper.collector | Toplam 3000 arama sorgusu uretildi, hedef: 20 firma
+2026-03-25 15:59:50 | INFO     | TRScraper.collector | Hedef firma sayisina ulasildi: 109
+2026-03-25 15:59:50 | INFO     | TRScraper.collector | Toplam 20 benzersiz firma toplandi
+2026-03-25 15:59:50 | INFO     | TRScraper | Firma kazima tamamlandi: 109 firma, 20 sorgu, 91 sayfa tarandi
+2026-03-25 15:59:50 | INFO     | TRScraper | Toplam 20 firma yuklendi
+2026-03-25 15:59:56 | INFO     | TRScraper | Domain sonuclari: 10/20 basarili (%50.0)
+2026-03-25 16:00:32 | INFO     | TRScraper | Temizlenmis sonuc: 20 kayit
+2026-03-25 16:00:32 | INFO     | TRScraper | CSV kaydedildi: output\20260325_160032_firmalar.csv
+2026-03-25 16:00:32 | INFO     | TRScraper | Excel kaydedildi: output\20260325_160032_firmalar.xlsx
+2026-03-25 16:00:32 | INFO     | TRScraper | TXT rapor: output\20260325_160032_teknik_analiz.txt
+2026-03-25 16:00:32 | INFO     | TRScraper | JSON rapor: output\20260325_160032_maliyet_raporu.json
+2026-03-25 16:00:32 | INFO     | TRScraper | HTML rapor: output\20260325_160032_rapor.html
+2026-03-25 16:00:32 | INFO     | TRScraper | Pipeline tamamlandi: 20 firma, 10 website, 10 email, 0dk 54sn, 0.4 firma/sn, maliyet=$0.0000

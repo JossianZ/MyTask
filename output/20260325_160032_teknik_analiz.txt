@@ -1,0 +1,89 @@
+======================================================================
+  TÜRKIYE FIRMA VERI TOPLAMA SISTEMI - TEKNIK ANALIZ RAPORU
+  Tarih: 2026-03-25 16:00:32
+======================================================================
+
+─── 1. SISTEM BILGILERI ───────────────────────────────────────
+  İşletim Sistemi:     Windows-11-10.0.26200-SP0
+  Python Sürümü:       3.14.3
+  İşlemci:             Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+  CPU Çekirdek:        12
+  Toplam RAM:          7.65 GB
+  Kullanılabilir RAM:  0.5 GB
+
+─── 2. PERFORMANS METRIKLERI ─────────────────────────────────
+  Toplam Süre:         0dk 54sn
+  İşleme Hızı:         0.4 firma/sn
+  Toplam İstek:        436
+  Toplam Bant Genişliği: 15.56 MB
+
+─── 3. VERI SONUÇLARI ────────────────────────────────────────
+  Toplam Firma:        20
+  Website Bulunan:     10 (50.0%)
+  Email Bulunan:       10 (50.0%)
+    - Scrape Edilen:   6
+    - Tahmin Edilen:   4
+    - Bulunamayan:     0
+
+─── 4. MALIYET ANALIZI ───────────────────────────────────────
+  SerpAPI Çağrısı:     0
+  SerpAPI Maliyeti:    $0.0000
+  Proxy İstek Sayısı:  0
+  Proxy Maliyeti:      $0.0000
+  ──────────────────────────────────
+  TOPLAM MALIYET:      $0.0000
+  Firma Başı Maliyet:  $0.000000
+
+─── 5. HATA ANALIZI ──────────────────────────────────────────
+  timeout                         25
+  http_404                        25
+  http_202                        23
+  http_403                         4
+  http_503                         2
+
+─── 6. HTTP DURUM KODU DAĞILIMI ──────────────────────────────
+  200 OK                                  179
+  202                                      23
+  403 Forbidden                             4
+  404 Not Found                            25
+  503 Service Unavailable                   2
+
+─── 7. AŞAMA BAZLI PERFORMANS ────────────────────────────────
+  [firma_toplama]
+    Süre:              0dk 12sn
+    İşlenen:           20
+    Başarılı:          20
+    Başarısız:         0
+    Hız:               1.6 öğe/sn
+    Bant Genişliği:    0.00 MB
+
+  [domain_bulma]
+    Süre:              0dk 5sn
+    İşlenen:           20
+    Başarılı:          10
+    Başarısız:         10
+    Hız:               3.4 öğe/sn
+    Bant Genişliği:    4.15 MB
+
+  [email_cikarma]
+    Süre:              0dk 36sn
+    İşlenen:           10
+    Başarılı:          6
+    Başarısız:         0
+    Hız:               0.3 öğe/sn
+    Bant Genişliği:    3.53 MB
+
+  [export]
+    Süre:              0dk 0sn
+    İşlenen:           20
+    Başarılı:          20
+    Başarısız:         0
+    Hız:               60.1 öğe/sn
+    Bant Genişliği:    0.00 MB
+
+─── 8. 100K ÖLÇEK TAHMİNİ ────────────────────────────────────
+  Tahmini 100K Süre:     76s 15dk 0sn
+  Tahmini 100K Maliyet:  $0.00
+  Tahmini 100K Bant:     77800.0 MB
+
+======================================================================

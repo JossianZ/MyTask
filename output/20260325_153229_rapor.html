@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TR Firma Scraper - Teknik Analiz Raporu</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --border: #334155;
+  --text: #e2e8f0; --muted: #94a3b8; --accent: #3b82f6;
+  --green: #22c55e; --red: #ef4444; --yellow: #f59e0b; --purple: #a855f7; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI',system-ui,sans-serif; background:var(--bg);
+  color:var(--text); padding:2rem; line-height:1.6; }
+.container { max-width:1200px; margin:0 auto; }
+h1 { text-align:center; font-size:1.8rem; margin-bottom:.5rem; color:var(--accent); }
+.subtitle { text-align:center; color:var(--muted); margin-bottom:2rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin-bottom:2rem; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.5rem; }
+.card h3 { font-size:.85rem; color:var(--muted); text-transform:uppercase; letter-spacing:.5px; margin-bottom:.5rem; }
+.card .value { font-size:2rem; font-weight:700; }
+.card .sub { font-size:.8rem; color:var(--muted); margin-top:.25rem; }
+.green { color:var(--green); } .red { color:var(--red); }
+.yellow { color:var(--yellow); } .blue { color:var(--accent); }
+.purple { color:var(--purple); }
+.section { background:var(--card); border:1px solid var(--border);
+  border-radius:12px; padding:1.5rem; margin-bottom:1.5rem; }
+.section h2 { font-size:1.1rem; margin-bottom:1rem; color:var(--accent); border-bottom:1px solid var(--border); padding-bottom:.5rem; }
+table { width:100%; border-collapse:collapse; }
+th, td { padding:.6rem .8rem; text-align:left; border-bottom:1px solid var(--border); font-size:.9rem; }
+th { color:var(--muted); font-weight:600; font-size:.8rem; text-transform:uppercase; }
+.bar-container { background:var(--border); border-radius:6px; height:24px; overflow:hidden; margin-top:.5rem; }
+.bar-fill { height:100%; border-radius:6px; display:flex; align-items:center; padding-left:8px; font-size:.75rem; font-weight:600; color:#fff; }
+.cost-highlight { background:linear-gradient(135deg,#1e293b,#0f172a); border:2px solid var(--accent);
+  text-align:center; padding:2rem; }
+.cost-highlight .value { font-size:3rem; color:var(--green); }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🇹🇷 TR Firma Scraper - Teknik Analiz Raporu</h1>
+  <p class="subtitle">2026-03-25 15:32:30 · Windows-11-10.0.26200-SP0</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Toplam Firma</h3>
+      <div class="value blue">5</div>
+      <div class="sub">İşlenen firma sayısı</div>
+    </div>
+    <div class="card">
+      <h3>Website Bulunan</h3>
+      <div class="value green">5</div>
+      <div class="sub">100.0% başarı oranı</div>
+      <div class="bar-container"><div class="bar-fill" style="width:100.0%;background:var(--green)">100%</div></div>
+    </div>
+    <div class="card">
+      <h3>Email Bulunan</h3>
+      <div class="value purple">5</div>
+      <div class="sub">100.0% başarı oranı</div>
+      <div class="bar-container"><div class="bar-fill" style="width:100.0%;background:var(--purple)">100%</div></div>
+    </div>
+    <div class="card">
+      <h3>İşleme Hızı</h3>
+      <div class="value yellow">1.5</div>
+      <div class="sub">firma/saniye · 0dk 3sn</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card cost-highlight">
+      <h3>Toplam Maliyet</h3>
+      <div class="value">$0.0000</div>
+      <div class="sub">SerpAPI: $0.0000 · Proxy: $0.0000</div>
+    </div>
+    <div class="card">
+      <h3>Bant Genişliği</h3>
+      <div class="value blue">2.1 MB</div>
+      <div class="sub">87 HTTP isteği</div>
+    </div>
+    <div class="card">
+      <h3>100K Tahmini</h3>
+      <div class="value yellow">18s 20dk</div>
+      <div class="sub">Maliyet: $0.00 · Bant: 42000.0 MB</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📊 Aşama Bazlı Performans</h2>
+    <table>
+      <thead><tr><th>Aşama</th><th>Süre</th><th>İşlenen</th><th>Başarılı</th><th>Başarısız</th><th>Hız</th></tr></thead>
+      <tbody><tr><td><strong>firma_toplama</strong></td><td>0dk 0sn</td><td>5</td><td style='color:#22c55e'>5</td><td style='color:#ef4444'>0</td><td>2210.1/sn</td></tr>
+<tr><td><strong>domain_bulma</strong></td><td>0dk 1sn</td><td>5</td><td style='color:#22c55e'>5</td><td style='color:#ef4444'>0</td><td>3.3/sn</td></tr>
+<tr><td><strong>email_cikarma</strong></td><td>0dk 1sn</td><td>5</td><td style='color:#22c55e'>4</td><td style='color:#ef4444'>0</td><td>4.2/sn</td></tr>
+<tr><td><strong>export</strong></td><td>0dk 0sn</td><td>5</td><td style='color:#22c55e'>5</td><td style='color:#ef4444'>0</td><td>11.7/sn</td></tr>
+</tbody>
+    </table>
+  </div>
+
+  <div class="grid" style="grid-template-columns:1fr 1fr">
+    <div class="section">
+      <h2>⚠️ Hata Dağılımı</h2>
+      <table>
+        <thead><tr><th>Hata Türü</th><th>Sayı</th></tr></thead>
+        <tbody><tr><td>http_404</td><td>21</td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="section">
+      <h2>🌐 HTTP Durum Kodları</h2>
+      <table>
+        <thead><tr><th>Durum</th><th>Sayı</th></tr></thead>
+        <tbody><tr><td><span style='color:#22c55e;font-weight:bold'>200</span> OK</td><td>33</td></tr>
+<tr><td><span style='color:#ef4444;font-weight:bold'>404</span> Not Found</td><td>21</td></tr>
+</tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🖥️ Sistem Bilgileri</h2>
+    <table>
+      <tr><td>İşletim Sistemi</td><td>Windows-11-10.0.26200-SP0</td></tr>
+      <tr><td>Python</td><td>3.14.3</td></tr>
+      <tr><td>CPU</td><td>Intel64 Family 6 Model 186 Stepping 3, GenuineIntel (12 çekirdek)</td></tr>
+      <tr><td>RAM</td><td>7.65 GB (kullanılabilir: 0.53 GB)</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>💡 Email Dağılımı</h2>
+    <table>
+      <tr><td>Scrape Edilen (gerçek)</td><td><strong class="green">4</strong></td></tr>
+      <tr><td>Tahmin Edilen</td><td><strong class="yellow">1</strong></td></tr>
+      <tr><td>Bulunamayan</td><td><strong class="red">0</strong></td></tr>
+      <tr><td>Domain Bulunamayan</td><td><strong class="red">0</strong></td></tr>
+    </table>
+  </div>
+
+</div>
+</body>
+</html>

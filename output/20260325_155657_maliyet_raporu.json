@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-03-25T15:56:57.794742",
+  "system_info": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.14.3",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "cpu_count": 12,
+    "ram_total_gb": 7.65,
+    "ram_available_gb": 0.69
+  },
+  "data_stats": {
+    "total": 20,
+    "with_website": 15,
+    "with_email": 15,
+    "scraped": 7,
+    "guessed": 8,
+    "not_found": 0,
+    "no_domain": 5,
+    "website_pct": 75.0,
+    "email_pct": 75.0
+  },
+  "cost_summary": {
+    "total_requests": 487,
+    "serpapi_calls": 0,
+    "proxy_requests": 0,
+    "total_bandwidth_mb": 28.53,
+    "elapsed_seconds": 236.9,
+    "serpapi_cost_usd": 0.0,
+    "proxy_cost_usd": 0.0,
+    "total_cost_usd": 0.0,
+    "error_counts": {
+      "http_403": 4,
+      "http_202": 17,
+      "timeout": 58,
+      "http_404": 78
+    },
+    "status_code_distribution": {
+      "200": 165,
+      "403": 4,
+      "202": 17,
+      "404": 78
+    },
+    "phase_metrics": {
+      "firma_toplama": {
+        "start_time": 1774443181.0212803,
+        "end_time": 1774443194.164038,
+        "elapsed_seconds": 13.142757654190063,
+        "items_processed": 20,
+        "items_success": 20,
+        "items_failed": 0,
+        "requests_made": 0,
+        "bandwidth_bytes": 0
+      },
+      "domain_bulma": {
+        "start_time": 1774443194.1653879,
+        "end_time": 1774443196.8823195,
+        "elapsed_seconds": 2.7169315814971924,
+        "items_processed": 20,
+        "items_success": 15,
+        "items_failed": 5,
+        "requests_made": 20,
+        "bandwidth_bytes": 4404241
+      },
+      "email_cikarma": {
+        "start_time": 1774443196.8834434,
+        "end_time": 1774443417.4369578,
+        "elapsed_seconds": 220.55351448059082,
+        "items_processed": 15,
+        "items_success": 7,
+        "items_failed": 0,
+        "requests_made": 15,
+        "bandwidth_bytes": 18701792
+      },
+      "export": {
+        "start_time": 1774443417.4374323,
+        "end_time": 1774443417.792344,
+        "elapsed_seconds": 0.35491180419921875,
+        "items_processed": 20,
+        "items_success": 20,
+        "items_failed": 0,
+        "requests_made": 0,
+        "bandwidth_bytes": 0
+      }
+    }
+  }
+}
